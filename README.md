@@ -31,7 +31,7 @@ git clone https://github.com/tigeaa/browseroperater.git
 cd browseroperater
 
 # Windows
-setup.bat
+.\setup.bat
 
 # Linux/Mac
 chmod +x setup.sh
